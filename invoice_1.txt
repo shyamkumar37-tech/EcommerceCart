@@ -1,0 +1,16 @@
+E-COMMERCE INVOICE
+SDG 12: Responsible Consumption and Production
+==============================================
+
+Order ID: 1
+Date: 2025-10-14 23:28:47
+
+Items:
+----------------------------------------------
+Whole Wheat Bread              x4  $9.96
+----------------------------------------------
+Total Amount: $9.96
+Payment Method: Card
+
+Thank you for shopping responsibly!
+Remember: Reduce, Reuse, Recycle

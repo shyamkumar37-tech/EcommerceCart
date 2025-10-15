@@ -1,0 +1,16 @@
+E-COMMERCE INVOICE
+SDG 12: Responsible Consumption and Production
+==============================================
+
+Order ID: 2
+Date: 2025-10-14 23:29:47
+
+Items:
+----------------------------------------------
+Headphones                     x1  $79.99
+----------------------------------------------
+Total Amount: $79.99
+Payment Method: UPI
+
+Thank you for shopping responsibly!
+Remember: Reduce, Reuse, Recycle
